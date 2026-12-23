@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm
+.idea/
+
+# Environment variants
+.env.*
+!.env.example
+
+# Chroma vector database
+chroma_db/
+.chroma/
